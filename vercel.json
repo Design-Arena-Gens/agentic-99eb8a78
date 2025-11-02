@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "agentic-99eb8a78",
+  "crons": [
+    { "path": "/api/cron/run", "schedule": "*/15 * * * *" }
+  ]
+}
